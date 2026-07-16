@@ -1,1 +1,13 @@
 # To-Do List
+Complete Git lesson
+Review HTML basics
+Start JavaScript exercises
+cat >> tasks.txt << 'EOF'
+Complete Git lesson
+Review HTML basics
+Start JavaScript exercises
+EOF
+git add tasks.txt
+git add tasks.txt
+git commit -m "Add tasks for git, HTML, and JavaScript practice"
+git push origin main
